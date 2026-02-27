@@ -41,8 +41,7 @@ public class Main {
         Scanner scanner = new Scanner(System.in);
         System.out.println("Enter the number of shipments:");
         int numberOfShipments = scanner.nextInt();
-        scanner.nextLine(); // Consume the newline character
-
+        scanner.nextLine();
         Shipment[] shipments = new Shipment[numberOfShipments];
         for (int i = 0; i < numberOfShipments; i++) {
             System.out.println("Enter details for shipment " + (i + 1) + ":");
