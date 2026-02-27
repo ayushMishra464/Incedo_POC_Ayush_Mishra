@@ -51,7 +51,7 @@ public class Main {
             String modeOfTransportation = scanner.nextLine();
             System.out.print("Total Weight (in Kg): ");
             Float totalWeight = scanner.nextFloat();
-            scanner.nextLine(); // Consume the newline character
+            scanner.nextLine(); 
             System.out.print("Arrival Port: ");
             String arrivalPort = scanner.nextLine();
             System.out.print("Departure Port: ");
